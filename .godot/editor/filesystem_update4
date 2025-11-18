@@ -1,0 +1,10 @@
+res://scenes/level_desert_01.tscn
+res://Shaders/blur_bg.gdshader
+res://scenes/gold.gd
+res://assets/ui/HeartsHUD.gd
+res://scenes/MainMenu.gd
+res://scenes/PickupFX.gd
+res://scenes/player.gd
+res://scripts/Scorpion.gd
+res://scripts/Snake.gd
+res://scenes/level_desert_01.gd

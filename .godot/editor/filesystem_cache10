@@ -1,0 +1,53 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1760784307
+icon.svg::CompressedTexture2D::1208596348532390670::1760266745::1760266755::1::::<><><>0<>0<>e263bda173541716ce7074136efaaaa3<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://assets/::1760778982
+::res://assets/backgrounds/::1760286344
+desert_bg.png::CompressedTexture2D::1867911806351999849::1760271534::1760271535::1::::<><><>0<>0<>6863f2d553e82cf0aabe7bac45edf8cc<>res://.godot/imported/desert_bg.png-04e852e2dc66cdd7eafba27afe53fe8f.ctex::
+::res://assets/items/::1760455150
+Rock-1.png::CompressedTexture2D::4886785172911910736::1760455142::1760455142::1::::<><><>0<>0<>3d90d121d67aa64d5120afb8558a3f0c<>res://.godot/imported/Rock-1.png-c48f158273f25a45a35db363bf5af447.ctex::
+Rock-2.png::CompressedTexture2D::4931129191021747785::1760455147::1760455147::1::::<><><>0<>0<>2225bdc2b57d80b2e782141b547c3c67<>res://.godot/imported/Rock-2.png-2fd2f00a1bf9479caa498c011fe3b8cd.ctex::
+Rock-3.png::CompressedTexture2D::906535325636650423::1760455149::1760455150::1::::<><><>0<>0<>70372f9e2210f50c094a9b9ae084f249<>res://.godot/imported/Rock-3.png-965525d8bb6ffac4766f9e279284b6ed.ctex::
+::res://assets/Main characters/::1760708390
+Crab.png::CompressedTexture2D::9212151230999387514::1760707977::1760707977::1::::<><><>0<>0<>ff653ff1d855cc7a4d41f6d7a1fb4a4a<>res://.godot/imported/Crab.png-e85d63a8072a1b514ea0b9e3b95a4daa.ctex::
+Driving left.png::CompressedTexture2D::360707101228914863::1760286340::1760286345::1::::<><><>0<>0<>f161f8aed0f9f648f3c0843cb2cedc2a<>res://.godot/imported/Driving left.png-0cffaae612e831031302dac861862243.ctex::
+drivin_down-removebg-preview.png::CompressedTexture2D::9027765123530883912::1760284596::1760284596::1::::<><><>0<>0<>af9c0b1569e8b5374a12d6f747de6e5d<>res://.godot/imported/drivin_down-removebg-preview.png-9f89bab37bee2babd9ad1b9ef484fc6e.ctex::
+drivin_right-removebg-preview (1).png::CompressedTexture2D::2587727230568940158::1760283728::1760283729::1::::<><><>0<>0<>81a57fa5363844171c5fc61e969e27e7<>res://.godot/imported/drivin_right-removebg-preview (1).png-611fd0dc6ae35d3199c725049f31e24f.ctex::
+drivin_up-removebg-preview.png::CompressedTexture2D::3187163056721371407::1760285646::1760285652::1::::<><><>0<>0<>8b0b71971d281fbfdd567bea40736b28<>res://.godot/imported/drivin_up-removebg-preview.png-0328d4dd55cc22ea9fa1ef66f25787fa.ctex::
+Scorpion.png::CompressedTexture2D::7038833348583516688::1760703473::1760703473::1::::<><><>0<>0<>6dc6b382d74b220b01969f15eafecc02<>res://.godot/imported/Scorpion.png-6194e970d5aeaccbea0a2c966e07ce34.ctex::
+Snake-frame.png::CompressedTexture2D::2605188323160026836::1760708389::1760708390::1::::<><><>0<>0<>3fe00da13bfd8e86746f324efa73d918<>res://.godot/imported/Snake-frame.png-a7a21f9e8bcda4b66d21c180c192d005.ctex::
+::res://assets/sfx/::1760463166
+coin-257878.mp3::AudioStreamMP3::1783913564272353321::1760463166::1760463166::1::::<><><>0<>0<>adf15d7e3ed6fec3b972419503ecf382<>res://.godot/imported/coin-257878.mp3-d29eef9b8b6e45e35d62285ade4d0fd9.mp3str::
+::res://assets/sprites/::1760267375
+::res://assets/tiles/::1760267384
+::res://assets/ui/::1760778988
+GAME_OVER.png::CompressedTexture2D::8748510011680542198::1760778987::1760778988::1::::<><><>0<>0<>51d02c9c850572f2d740592b3cad8bb0<>res://.godot/imported/GAME_OVER.png-3e675a3de0a43c5447f131ff305a082f.ctex::
+Heart.png::CompressedTexture2D::5848940810370997723::1760774088::1760774089::1::::<><><>0<>0<>619b15d28ec90ea6f6486d681cb182d8<>res://.godot/imported/Heart.png-937d8a1966a4949eaae46f01c378042f.ctex::
+HeartsHUD.gd::GDScript::6957039533425940661::1760774546::0::1::::<>HBoxContainer<><>0<>0<><>::
+Logo.png::CompressedTexture2D::8871339505216098707::1760778987::1760778988::1::::<><><>0<>0<>ef2019f8a637a678d8d5b9738dfa81a2<>res://.godot/imported/Logo.png-0b0d845e68d03e96feb835007c1c5dd8.ctex::
+Play_Again.png::CompressedTexture2D::2982716585066567784::1760778987::1760778988::1::::<><><>0<>0<>8823376505ba4fbd434343c71008a402<>res://.godot/imported/Play_Again.png-6b76949d2beb9d065bb97e9986a59741.ctex::
+Retry.png::CompressedTexture2D::8174351387016493236::1760778987::1760778988::1::::<><><>0<>0<>9a0428ebbc6b86cb93013706b32d76cc<>res://.godot/imported/Retry.png-6ca4923512028fdd9c92062a8e7bfe46.ctex::
+Start.png::CompressedTexture2D::7224524603277366806::1760778987::1760778988::1::::<><><>0<>0<>ea171fbbce69f7ecf94ed2701300493d<>res://.godot/imported/Start.png-7e43db6d9b2301030f96e54454c73c2b.ctex::
+You_Won.png::CompressedTexture2D::9048828168213107265::1760778987::1760778988::1::::<><><>0<>0<>818c791904b5496fc8dbfe5b1c4e197d<>res://.godot/imported/You_Won.png-fe36a8d4be95269a67ee62f4ed71fd9a.ctex::
+::res://scenes/::1760784001
+Crab.tscn::PackedScene::709041331172939568::1760710636::0::1::::<><><>0<>0<><>::uid://d4io1xkh544kk::::res://assets/Main characters/Crab.png<>uid://bf74bx3igpyrt::::res://scripts/Crab.gd
+gold.gd::GDScript::7107155272590596919::1760702133::0::1::::<>Area2D<><>0<>0<><>::
+Gold.tscn::PackedScene::1668510093530311100::1760458446::0::1::::<><><>0<>0<><>::uid://c8i02rf2k4rj0::::res://scenes/gold.gd<>uid://cbvgvxliw1lbs::::res://assets/items/Rock-1.png<>uid://cciw8h17dyxs0::::res://assets/items/Rock-2.png<>uid://m6erfbvp56sx::::res://assets/items/Rock-3.png
+level_desert_01.gd::GDScript::352639955086412135::1760783810::0::1::::<>Node2D<><>0<>0<><>::
+level_desert_01.tscn::PackedScene::1396817020213193189::1760784001::0::1::::<><><>0<>0<><>::uid://1u3h8etktj6p::::res://assets/backgrounds/desert_bg.png<>uid://fa26tnkabagt::::res://scenes/level_desert_01.gd<>uid://b8eqtecuedgy2::::res://scenes/player.tscn<>uid://c6eboo6ujmmrt::::res://assets/ui/HeartsHUD.gd<>uid://cpljg25u3pt36::::res://assets/ui/Heart.png<>uid://d16k433g25b0l::::res://assets/ui/You_Won.png<>uid://biq3521gqhe4g::::res://assets/ui/Play_Again.png<>uid://dwv3xgcjy8ack::::res://assets/ui/GAME_OVER.png<>uid://dopymxiu2h3oa::::res://assets/ui/Retry.png<>uid://cpff8qsiyx50x::::res://Shaders/blur_bg.gdshader
+MainMenu.gd::GDScript::1504650350407404648::1760783810::0::1::::<>Control<><>0<>0<><>::
+MainMenu.tscn::PackedScene::325815060781368738::1760783584::0::1::::<><><>0<>0<><>::uid://cpff8qsiyx50x::::res://Shaders/blur_bg.gdshader<>uid://vo4mvnbmnhrc::::res://scenes/MainMenu.gd<>uid://dynlwvmcl8y64::::res://assets/ui/Logo.png<>uid://1u3h8etktj6p::::res://assets/backgrounds/desert_bg.png<>uid://da6u4nufmt855::::res://assets/ui/Start.png
+PickupFX.gd::GDScript::7615267797719909833::1760463226::0::1::::<>Node2D<><>0<>0<><>::
+PickupFX.tscn::PackedScene::6860271810010527587::1760464258::0::1::::<><><>0<>0<><>::uid://dgq5l3ky4lurp::::res://scenes/PickupFX.gd<>uid://0oe2b572sdr2::::res://assets/sfx/coin-257878.mp3
+player.gd::GDScript::8893830710973207102::1760775787::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.tscn::PackedScene::4711915650830054203::1760705568::0::1::::<><><>0<>0<><>::uid://dyyide244i1ks::::res://scenes/player.gd<>uid://bc4rqv0867n47::::res://assets/Main characters/drivin_right-removebg-preview (1).png<>uid://d1vd8clr3yjjs::::res://assets/Main characters/drivin_down-removebg-preview.png<>uid://bln5d0bjdx8nj::::res://assets/Main characters/drivin_up-removebg-preview.png<>uid://fey18agiswpj::::res://assets/Main characters/Driving left.png
+scorpion.tscn::PackedScene::2907991817098593977::1760707534::0::1::::<><><>0<>0<><>::uid://c7jws60an64xg::::res://assets/Main characters/Scorpion.png<>uid://botvsnubc0umd::::res://scripts/Scorpion.gd
+Snake.tscn::PackedScene::3751794299387070250::1760711299::0::1::::<><><>0<>0<><>::uid://cmtme65otvv0::::res://scripts/Snake.gd<>uid://bdd8coe6ufeo7::::res://assets/Main characters/Snake-frame.png
+::res://scripts/::1760775615
+Crab.gd::GDScript::2805188820261004429::1760775615::0::1::::<>CharacterBody2D<><>0<>0<><>::
+EnemyBase.gd::GDScript::2867195392160252291::1760703669::0::1::::<>CharacterBody2D<><>0<>0<><>::
+Scorpion.gd::GDScript::3409595586839828467::1760707410::0::1::::<>CharacterBody2D<><>0<>0<><>::
+Snake.gd::GDScript::166325532079084335::1760711126::0::1::::<>CharacterBody2D<><>0<>0<><>::
+::res://Shaders/::1760783029
+blur_bg.gdshader::Shader::5836359295466257433::1760783029::0::1::::<><><>0<>0<><>::
+::res://ui/::1760267415
